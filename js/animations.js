@@ -368,6 +368,12 @@
       return;
     }
 
+    /* Off on phones and touch screens: the effect is barely visible
+       there and the per-frame transforms make scrolling choppy */
+    if (window.matchMedia && window.matchMedia('(hover: none), (max-width: 900px)').matches) {
+      return;
+    }
+
     var items = [];
 
     function measure() {
@@ -412,7 +418,14 @@
 
     measure();
     window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', measure);
+    /* Only re-measure when the width changes, not when a mobile
+       browser's address bar slides in or out */
+    var lastWidth = window.innerWidth;
+    window.addEventListener('resize', function () {
+      if (window.innerWidth === lastWidth) return;
+      lastWidth = window.innerWidth;
+      measure();
+    });
   }
 
   document.addEventListener('DOMContentLoaded', function () {

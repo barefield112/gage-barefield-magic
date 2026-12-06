@@ -325,6 +325,25 @@ h1.section-head__title {
   will-change: transform;
 }
 
+/* Phones and touch screens: parallax is off (see initParallax), so
+   images don't need their own GPU layers, and reveals are shorter and
+   lighter so scrolling stays smooth */
+@media (hover: none), (max-width: 900px) {
+  [data-parallax] {
+    will-change: auto;
+  }
+
+  .fade-up {
+    transform: translateY(14px);
+    transition: opacity 0.55s ease-out, transform 0.6s var(--ease);
+  }
+
+  .fade-up--delay-1 { transition-delay: 0.04s; }
+  .fade-up--delay-2 { transition-delay: 0.08s; }
+  .fade-up--delay-3 { transition-delay: 0.12s; }
+  .fade-up--delay-4 { transition-delay: 0.16s; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1419,7 +1438,9 @@ body:not(:has(.hero, .page-hero)) .site-nav {
 
 @media (max-width: 1024px) {
   .services-grid .service-card:nth-child(n) {
-    transform: translateY(28px);
+    transform: translateY(14px);
+    transition: transform 0.6s var(--ease), opacity 0.55s ease-out;
+    transition-delay: 0s;
   }
 
   .services-grid .service-card.is-visible {
