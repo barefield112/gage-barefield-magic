@@ -18,12 +18,12 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="icon" type="image/png" sizes="32x32" href="assets/Images%20Used/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="assets/Images%20Used/favicon-16.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/Images%20Used/apple-touch-icon.png" />
-<meta name="theme-color" content="#111111" />
+<meta name="theme-color" content="#0e0d0c" />
 
 <link rel="stylesheet" href="styles.css" />
   <!-- Microsoft Clarity -->
@@ -39,30 +39,31 @@
 
 <header class="site-nav" id="site-nav">
   <div class="site-nav__inner">
-    <a href="/" class="site-nav__logo">
+    <a href="index.html" class="site-nav__logo">
       <img src="assets/Images%20Used/gb-logo.webp" alt="Gage Barefield monogram" class="site-nav__mark" />
       <span class="site-nav__word">Gage Barefield</span>
     </a>
 
     <nav class="site-nav__links" aria-label="Primary">
-      <a href="/" class="site-nav__link">Home</a>
-      <a href="/about" class="site-nav__link">About Gage</a>
+      <a href="index.html" class="site-nav__link">Home</a>
+      <a href="about.html" class="site-nav__link">About Gage</a>
       <div class="site-nav__dropdown">
         <button type="button" class="site-nav__link site-nav__link--dropdown is-active" aria-expanded="false">
           Hire Gage For
           <svg class="site-nav__chevron" width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
         </button>
         <div class="site-nav__dropdown-menu">
-          <a href="/walk-around-magic" class="site-nav__dropdown-link">Close-Up / Walk-Around Magic</a>
-          <a href="/wedding-cocktail-hour" class="site-nav__dropdown-link">Wedding &amp; Cocktail Hour Magic</a>
-          <a href="/corporate-events" class="site-nav__dropdown-link">Corporate Event Magic</a>
-          <a href="/private-parties" class="site-nav__dropdown-link">Private Parties Magic</a>
+          <a href="walk-around-magic.html" class="site-nav__dropdown-link">Close-Up / Walk-Around Magic</a>
+          <a href="wedding-cocktail-hour.html" class="site-nav__dropdown-link">Wedding &amp; Cocktail Hour Magic</a>
+          <a href="corporate-events.html" class="site-nav__dropdown-link">Corporate Event Magic</a>
+          <a href="private-parties.html" class="site-nav__dropdown-link">Private Parties Magic</a>
         </div>
       </div>
-      <a href="/contact" class="site-nav__link">Contact Gage</a>
+      <a href="gallery.html" class="site-nav__link">Gallery</a>
+      <a href="contact.html" class="site-nav__link">Contact Gage</a>
     </nav>
 
-    <a href="/book-now" class="site-nav__cta">Inquire Now</a>
+    <a href="book-now.html" class="site-nav__cta">Inquire Now</a>
 
     <button type="button" class="site-nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -70,16 +71,17 @@
   </div>
 
   <div class="site-nav__mobile" id="navMobile">
-    <a href="/" class="site-nav__mobile-link">Home</a>
-    <a href="/about" class="site-nav__mobile-link">About Gage</a>
+    <a href="index.html" class="site-nav__mobile-link">Home</a>
+    <a href="about.html" class="site-nav__mobile-link">About Gage</a>
     <span class="site-nav__mobile-label">Hire Gage For</span>
-    <a href="/walk-around-magic" class="site-nav__mobile-link site-nav__mobile-link--sub">Close-Up / Walk-Around Magic</a>
-    <a href="/wedding-cocktail-hour" class="site-nav__mobile-link site-nav__mobile-link--sub">Wedding &amp; Cocktail Hour Magic</a>
-    <a href="/corporate-events" class="site-nav__mobile-link site-nav__mobile-link--sub">Corporate Event Magic</a>
-    <a href="/private-parties" class="site-nav__mobile-link site-nav__mobile-link--sub">Private Parties Magic</a>
-    <a href="/contact" class="site-nav__mobile-link">Contact Gage</a>
+    <a href="walk-around-magic.html" class="site-nav__mobile-link site-nav__mobile-link--sub">Close-Up / Walk-Around Magic</a>
+    <a href="wedding-cocktail-hour.html" class="site-nav__mobile-link site-nav__mobile-link--sub">Wedding &amp; Cocktail Hour Magic</a>
+    <a href="corporate-events.html" class="site-nav__mobile-link site-nav__mobile-link--sub">Corporate Event Magic</a>
+    <a href="private-parties.html" class="site-nav__mobile-link site-nav__mobile-link--sub">Private Parties Magic</a>
+    <a href="gallery.html" class="site-nav__mobile-link">Gallery</a>
+    <a href="contact.html" class="site-nav__mobile-link">Contact Gage</a>
     <a href="tel:+17852802756" class="site-nav__mobile-link">Call (785) 280-2756</a>
-    <a href="/book-now" class="site-nav__mobile-link site-nav__mobile-link--cta">Inquire Now</a>
+    <a href="book-now.html" class="site-nav__mobile-link site-nav__mobile-link--cta">Inquire Now</a>
   </div>
 </header>
 
@@ -89,15 +91,19 @@
     <div class="page-hero__bg page-hero__bg--private-parties" aria-hidden="true" data-parallax data-parallax-speed="0.12" data-parallax-max="18"></div>
     <div class="page-hero__inner">
       <span class="eyebrow fade-up">Hire Gage For</span>
-      <h1 class="page-hero__title fade-up fade-up--delay-1">Private Parties Magic</h1>
+      <h1 class="page-hero__title fade-up fade-up--delay-1">Private Party Magic</h1>
       <p class="page-hero__text fade-up fade-up--delay-2">
-        Close-up magic for birthdays, anniversaries, and family celebrations that's
-        fun for guests of every age, from the kids' table to the adults'.
+        Magic for birthdays, anniversaries, and family get-togethers that everyone can enjoy, no matter their age.
       </p>
+      <div class="page-hero__actions fade-up fade-up--delay-3">
+        <a href="book-now.html" class="btn btn--on-dark">Inquire Now</a>
+        <a href="#how" class="btn btn--ghost-on-dark">How It Works</a>
+      </div>
     </div>
   </section>
 
-  <section class="section">
+
+  <section class="section" id="how">
     <div class="container">
       <div class="media-copy">
         <div class="image-slot image-slot--square media-copy__media fade-up">
@@ -107,18 +113,16 @@
         <div class="media-copy__copy">
           <div class="section-head fade-up fade-up--delay-1">
             <span class="eyebrow">The Experience</span>
-            <h2 class="section-head__title">How It Works</h2>
+            <h2 class="section-head__title">Party magic <em>up close</em></h2>
           </div>
 
           <p class="description__text fade-up fade-up--delay-2">
-            Private parties are honestly where magic shines the most: birthdays,
-            anniversaries, graduations, and holiday gatherings all get a little more
-            special with close-up magic that pulls family and friends into the moment
-            together.
+            Birthdays, anniversaries, graduations, holidays, you name it. I get your family and friends involved so everyone is part of the fun together.
           </p>
           <p class="description__text fade-up fade-up--delay-3">
-            I tailor what I do to the room I'm in. Whether it's a living room full of kids at a birthday party or a mixed-generation family gathering, everyone gets a moment to remember.
+            Whether it&rsquo;s a house full of kids or a mix of all ages, I adjust to the room so everyone has a great time. I can stop by for 20 minutes or stay for the whole evening.
           </p>
+          <a href="book-now.html" class="btn btn--dark fade-up fade-up--delay-4">Inquire Now</a>
         </div>
       </div>
     </div>
@@ -128,130 +132,109 @@
     <div class="container">
       <div class="section-head section-head--center fade-up">
         <span class="eyebrow">Benefits</span>
-        <h2 class="section-head__title">Why Hosts Choose Private Party Magic</h2>
+        <h2 class="section-head__title">Why hosts book magic for their party</h2>
       </div>
 
       <div class="benefits-grid">
         <div class="benefit-card fade-up fade-up--delay-1">
           <span class="benefit-card__mark benefit-card__mark--suit" aria-hidden="true">&spades;</span>
           <div>
-            <h3 class="benefit-card__title">Fun for Every Age</h3>
-            <p class="benefit-card__text">I read the room and adjust, whether it's mostly kids, mostly adults, or a mix of both.</p>
+            <h3 class="benefit-card__title">Fun for the whole family</h3>
+            <p class="benefit-card__text">Kids, parents, and grandparents all get pulled into the same moment, so the whole family is having fun together instead of in separate corners.</p>
           </div>
         </div>
         <div class="benefit-card fade-up fade-up--delay-2">
           <span class="benefit-card__mark benefit-card__mark--suit benefit-card__mark--red" aria-hidden="true">&hearts;</span>
           <div>
-            <h3 class="benefit-card__title">Turns Any Room Into a Show</h3>
-            <p class="benefit-card__text">No stage, no special setup: living rooms, backyards, and banquet halls all work just fine.</p>
+            <h3 class="benefit-card__title">Lets you enjoy your own party</h3>
+            <p class="benefit-card__text">I keep your guests entertained, so you can relax and actually enjoy the celebration instead of running around making sure everyone is having fun.</p>
           </div>
         </div>
         <div class="benefit-card fade-up fade-up--delay-3">
           <span class="benefit-card__mark benefit-card__mark--suit" aria-hidden="true">&clubs;</span>
           <div>
-            <h3 class="benefit-card__title">Flexible Length &amp; Format</h3>
-            <p class="benefit-card__text">Whether you need a quick 20-minute visit or a whole evening of roaming entertainment, we'll make it work.</p>
+            <h3 class="benefit-card__title">Gets everyone off their phones</h3>
+            <p class="benefit-card__text">Instead of scrolling or sitting off on their own, your guests gather around and share the same jaw-dropping moment together.</p>
           </div>
         </div>
         <div class="benefit-card fade-up fade-up--delay-4">
           <span class="benefit-card__mark benefit-card__mark--suit benefit-card__mark--red" aria-hidden="true">&diams;</span>
           <div>
-            <h3 class="benefit-card__title">A Gift Guests Won't Forget</h3>
-            <p class="benefit-card__text">A fun, personal way to celebrate that people talk about long after the party's over.</p>
+            <h3 class="benefit-card__title">A gift they&rsquo;ll never forget</h3>
+            <p class="benefit-card__text">Booking magic for someone&rsquo;s celebration is a personal gift that gives them and everyone there a memory to hold on to.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="section-head section-head--center fade-up">
-        <span class="eyebrow">Testimonials</span>
-        <h2 class="section-head__title">Hear From Past Clients</h2>
+  <section class="section reviews">
+    <div class="container reviews__grid">
+      <div class="image-slot reviews__media fade-up">
+        <img class="image-slot__photo" src="assets/Images%20Used/page-hero-private-parties.webp" alt="A young guest grinning at a trick while Gage performs at the table" loading="lazy" data-parallax data-parallax-speed="0.08" data-parallax-max="12" />
       </div>
 
-      <div class="testimonials-grid">
-        <div class="testimonial-card fade-up fade-up--delay-1">
-          <div class="testimonial-card__person">
-            <span class="avatar">
-              <img class="avatar__photo" src="assets/Images%20Used/jackson-greene.webp" alt="Jackson Greene" />
-            </span>
-            <div>
-              <p class="testimonial-card__name">Jackson Greene</p>
-              <p class="testimonial-card__role">Company Christmas Party</p>
-            </div>
-          </div>
-          <div class="testimonial-card__bubble">
-            <div class="testimonial-card__stars" role="img" aria-label="5 out of 5 stars">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            </div>
-            <p class="testimonial-card__quote">
-            Gage performed at our company Christmas party and it was an absolute crowd-pleaser!
-            He did a great job of keeping everyone engaged and ended with a trick that left
-            everyone totally stunned. I still don't know how it was possible to this day! If
-            you're looking for a magician for your next wedding, party, venue, or event, I
-            couldn't recommend Gage more!
-            </p>
-            <button type="button" class="testimonial-card__toggle" hidden>Read More</button>
-          </div>
+      <div class="reviews__body">
+        <div class="section-head fade-up">
+          <span class="eyebrow">Reviews</span>
+          <h2 class="section-head__title">Hear it from my clients</h2>
         </div>
-        <div class="testimonial-card fade-up fade-up--delay-2">
-          <div class="testimonial-card__person">
-            <span class="avatar">
-              <img class="avatar__photo" src="assets/Images%20Used/andre-chavez.jpg" alt="Andre Chavez" />
-            </span>
-            <div>
-              <p class="testimonial-card__name">Andre Chavez</p>
-              <p class="testimonial-card__role">Wedding</p>
-            </div>
-          </div>
-          <div class="testimonial-card__bubble">
-            <div class="testimonial-card__stars" role="img" aria-label="5 out of 5 stars">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            </div>
-            <p class="testimonial-card__quote">
-            Mr. Barefield did an incredible job as a magician for my wedding. My daughter and the
-            adults were intrigued with his magic skills. He was the cherry on top for my wedding.
-            There is something about him that pulls all of your attention to him. This guy is
-            talented, smart, and very respectful. He is a great guy!
-            </p>
-            <button type="button" class="testimonial-card__toggle" hidden>Read More</button>
-          </div>
+
+        <div class="reviews__stage fade-up fade-up--delay-1" data-reviews aria-live="polite">
+          <figure class="review is-active" id="review-1">
+            <div class="review__stars" role="img" aria-label="5 out of 5 stars"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg></div>
+            <blockquote class="review__quote"><p>Gage performed at our company Christmas party and it was an absolute crowd-pleaser! He did a great job of keeping everyone engaged and ended with a trick that left everyone totally stunned. I still don't know how it was possible to this day! If you're looking for a magician for your next wedding, party, venue, or event, I couldn't recommend Gage more!</p></blockquote>
+            <figcaption class="review__person">
+              <span class="avatar"><img class="avatar__photo" src="assets/Images%20Used/jackson-greene.webp" alt="" /></span>
+              <span><span class="review__name">Jackson Greene</span><span class="review__role">Company Christmas Party</span></span>
+            </figcaption>
+          </figure>
+          <figure class="review" id="review-2" aria-hidden="true">
+            <div class="review__stars" role="img" aria-label="5 out of 5 stars"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg></div>
+            <blockquote class="review__quote"><p>Mr. Barefield did an incredible job as a magician for my wedding. My daughter and the adults were intrigued with his magic skills. He was the cherry on top for my wedding. There is something about him that pulls all of your attention to him. This guy is talented, smart, and very respectful. He is a great guy!</p></blockquote>
+            <figcaption class="review__person">
+              <span class="avatar"><img class="avatar__photo" src="assets/Images%20Used/andre-chavez.jpg" alt="" /></span>
+              <span><span class="review__name">Andre Chavez</span><span class="review__role">Wedding</span></span>
+            </figcaption>
+          </figure>
+          <figure class="review" id="review-3" aria-hidden="true">
+            <div class="review__stars" role="img" aria-label="5 out of 5 stars"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg></div>
+            <blockquote class="review__quote"><p>We hired Gage to come to our business. He was great with the customers and really kept people entertained the entire time. We had several great reviews with him.</p></blockquote>
+            <figcaption class="review__person">
+              <span class="avatar"><img class="avatar__photo" src="assets/Images%20Used/bailee.webp" alt="" /></span>
+              <span><span class="review__name">Bailee Bridwell</span><span class="review__role">Tennessee Riverboat Company</span></span>
+            </figcaption>
+          </figure>
         </div>
-        <div class="testimonial-card fade-up fade-up--delay-3">
-          <div class="testimonial-card__person">
-            <span class="avatar">
-              <img class="avatar__photo" src="assets/Images%20Used/bailee.webp" alt="Bailee Bridwell" />
-            </span>
-            <div>
-              <p class="testimonial-card__name">Bailee Bridwell</p>
-              <p class="testimonial-card__role">Tennessee Riverboat Company</p>
-            </div>
-          </div>
-          <div class="testimonial-card__bubble">
-            <div class="testimonial-card__stars" role="img" aria-label="5 out of 5 stars">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.97 6.28 6.78.75-5.02 4.75 1.37 6.72L12 17.9l-6.1 3.1 1.37-6.72-5.02-4.75 6.78-.75L12 2.5z"/></svg>
-            </div>
-            <p class="testimonial-card__quote">
-            We hired Gage to come to our business. He was great with the customers and really
-            kept people entertained the entire time. We had several great reviews with him.
-            </p>
-            <button type="button" class="testimonial-card__toggle" hidden>Read More</button>
-          </div>
+
+        <div class="reviews__controls fade-up fade-up--delay-2">
+          <button type="button" class="reviews__btn" data-reviews-prev aria-label="Previous review"><svg width="18" height="12" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M5.5 1L1 5l4.5 4M1 5h12" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <button type="button" class="reviews__btn" data-reviews-next aria-label="Next review"><svg width="18" height="12" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M8.5 1l4.5 4-4.5 4M13 5H1" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <span class="reviews__count"><span data-reviews-current>01</span> / 03</span>
+          <span class="reviews__bar" aria-hidden="true"><span class="reviews__bar-fill"></span></span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section photo-band">
+    <div class="container">
+      <div class="photo-band__head fade-up">
+        <div class="section-head">
+          <span class="eyebrow">Gallery</span>
+          <h2 class="section-head__title">Moments from recent events</h2>
+        </div>
+        <a href="gallery.html" class="link-arrow">
+          View the gallery
+          <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M8.5 1l4.5 4-4.5 4M13 5H1" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+      </div>
+      <div class="photo-band__grid fade-up fade-up--delay-1" data-gallery>
+        <a href="assets/Images%20Used/reaction-1.jpg" class="photo-band__item photo-band__item--lead" data-lightbox><img src="assets/Images%20Used/reaction-1.jpg" alt="Gage revealing a Rubik&#x27;s cube from a paper bag at a 21st birthday" width="1400" height="925" loading="lazy" /></a>
+        <a href="assets/Images%20Used/reaction-4.jpg" class="photo-band__item" data-lightbox><img src="assets/Images%20Used/reaction-4.jpg" alt="A birthday guest reacting to her card while Gage grins" width="1125" height="1500" loading="lazy" /></a>
+        <a href="assets/Images%20Used/reaction-3.jpg" class="photo-band__item" data-lightbox><img src="assets/Images%20Used/reaction-3.jpg" alt="A birthday guest holding up her card in disbelief" width="1400" height="952" loading="lazy" /></a>
+        <a href="assets/Images%20Used/hero-1.webp" class="photo-band__item" data-lightbox><img src="assets/Images%20Used/hero-1.webp" alt="Gage performing for guests seated on a riverboat deck" width="1920" height="1080" loading="lazy" /></a>
+        <a href="assets/Images%20Used/hero-2.webp" class="photo-band__item" data-lightbox><img src="assets/Images%20Used/hero-2.webp" alt="Guests laughing as Gage performs at their table" width="1920" height="1280" loading="lazy" /></a>
       </div>
     </div>
   </section>
@@ -260,13 +243,13 @@
     <div class="cta-banner__bg cta-banner__bg--private-parties" aria-hidden="true" data-parallax data-parallax-speed="0.1" data-parallax-max="16"></div>
     <div class="cta-banner__inner">
       <span class="eyebrow fade-up">Book Gage</span>
-      <h2 class="cta-banner__title fade-up fade-up--delay-1">Bring Magic to Your Next Celebration</h2>
+      <h2 class="cta-banner__title fade-up fade-up--delay-1">Let&rsquo;s make your party one to remember</h2>
       <p class="cta-banner__text fade-up fade-up--delay-2">
-        Send me your date and a few details, and we'll talk through your guest list and format.
+        Send me your date and a few details about your party. I&rsquo;ll get back to you soon, and we&rsquo;ll talk through your guest list and what will work best.
       </p>
       <div class="cta-banner__actions fade-up fade-up--delay-3">
-        <a href="/book-now" class="btn btn--on-dark">Inquire Now</a>
-        <a href="/contact" class="btn btn--ghost-on-dark">Ask a Question</a>
+        <a href="book-now.html" class="btn btn--on-dark">Inquire Now</a>
+        <a href="contact.html" class="btn btn--ghost-on-dark">Ask a Question</a>
       </div>
     </div>
   </section>
@@ -278,30 +261,32 @@
     <div class="site-footer__brand">
       <img src="assets/Images%20Used/gb-logo.webp" alt="Gage Barefield monogram" class="site-footer__mark" />
       <p class="site-footer__name">Gage Barefield</p>
-      <p class="site-footer__tagline">I bring close-up magic to corporate events, weddings, and private parties across the Knoxville area.</p>
+      <p class="site-footer__tagline">Close-up magic for weddings, corporate events, and private parties around Knoxville.</p>
     </div>
 
     <div class="site-footer__col">
       <span class="eyebrow">Explore</span>
-      <a href="/">Home</a>
-      <a href="/about">About Gage</a>
-      <a href="/walk-around-magic">Close-Up / Walk-Around Magic</a>
-      <a href="/wedding-cocktail-hour">Wedding &amp; Cocktail Hour Magic</a>
-      <a href="/corporate-events">Corporate Event Magic</a>
-      <a href="/private-parties">Private Parties Magic</a>
-      <a href="/contact">Contact Gage</a>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Gage</a>
+      <a href="walk-around-magic.html">Close-Up / Walk-Around Magic</a>
+      <a href="wedding-cocktail-hour.html">Wedding &amp; Cocktail Hour Magic</a>
+      <a href="corporate-events.html">Corporate Event Magic</a>
+      <a href="private-parties.html">Private Parties Magic</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact Gage</a>
     </div>
 
     <div class="site-footer__col">
       <span class="eyebrow">Get in Touch</span>
       <a href="mailto:gagebarefield12@gmail.com">gagebarefield12@gmail.com</a>
       <a href="tel:+17852802756">(785) 280-2756</a>
-      <a href="/book-now" class="site-footer__cta">Inquire Now &rarr;</a>
+      <a href="book-now.html" class="site-footer__cta">Inquire Now &rarr;</a>
     </div>
   </div>
 
   <div class="site-footer__bottom">
     <p>&copy; 2026 Gage Barefield. All Rights Reserved.</p>
+    <p>Based in Knoxville, TN.</p>
   </div>
 </footer>
 
