@@ -470,6 +470,7 @@ body:not(:has(.hero, .page-hero)) .site-nav {
 
 .site-nav__link {
   position: relative;
+  white-space: nowrap;
   font-family: var(--font-sans);
   font-size: 0.85rem;
   font-weight: 500;
@@ -2578,7 +2579,15 @@ a.contact__value:focus-visible {
   }
 }
 
-@media (max-width: 860px) {
+/* Tighter link spacing so the full nav fits down to 1025px */
+@media (max-width: 1200px) {
+  .site-nav__links {
+    gap: 1.5rem;
+  }
+}
+
+/* Below 1025px the links would wrap, so switch to the menu button */
+@media (max-width: 1024px) {
   .site-nav__links,
   .site-nav__cta {
     display: none;
@@ -2591,7 +2600,9 @@ a.contact__value:focus-visible {
   .site-nav__mobile {
     display: flex;
   }
+}
 
+@media (max-width: 860px) {
   .call-fab {
     display: flex;
   }
